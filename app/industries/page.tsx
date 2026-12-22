@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import IndustryShowcase from '@/components/home/IndustryShowcase';
 import {
   SITE_URL,
@@ -44,10 +42,7 @@ export default function IndustriesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main>
+      <main>
           <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-6 sm:pt-16">
             <div className="max-w-3xl">
               <p className="text-sm font-medium text-[#c6410e]">
@@ -83,10 +78,7 @@ export default function IndustriesPage() {
               </Link>
             </div>
           </section>
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }

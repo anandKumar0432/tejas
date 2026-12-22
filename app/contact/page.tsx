@@ -2,8 +2,6 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { Clock, Globe, Mail, Phone, ShieldCheck, Users } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import ContactForm from '@/components/contact/ContactForm';
 import {
   BRAND_COFOUNDER,
@@ -48,10 +46,7 @@ export default function ContactPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* Left Details Column */}
             <div className="lg:col-span-5">
@@ -188,10 +183,7 @@ export default function ContactPage() {
               </Suspense>
             </div>
           </div>
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }

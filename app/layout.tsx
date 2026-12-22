@@ -6,6 +6,8 @@ import {
   buildOrganizationJsonLd,
 } from '@/lib/seo';
 import PageTransition from '@/components/PageTransition';
+import SiteHeader from '@/components/SiteHeader';
+import SiteFooter from '@/components/SiteFooter';
 
 export const viewport: Viewport = {
   themeColor: '#c6410e',
@@ -105,7 +107,11 @@ export default function RootLayout({
             __html: JSON.stringify(organizationJsonLd),
           }}
         />
-        <PageTransition>{children}</PageTransition>
+        <SiteHeader />
+        <div className="bg-white pt-16 min-h-[calc(100vh-18rem)] rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
+          <PageTransition>{children}</PageTransition>
+        </div>
+        <SiteFooter />
       </body>
     </html>
   );

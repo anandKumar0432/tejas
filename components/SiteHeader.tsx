@@ -21,7 +21,7 @@ export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-neutral-200/80">
+    <header className="fixed top-0 left-0 right-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-neutral-200/80">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 sm:gap-8 px-4 sm:px-6 lg:px-8">
         {/* Zone 1: Crisp Emblem + Single-line Brand Lockup */}
         <Link
@@ -104,7 +104,7 @@ export default function SiteHeader() {
 
       {/* Responsive Mobile Drawer */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-neutral-200 bg-white px-4 py-4 shadow-lg">
+        <div className="md:hidden max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-neutral-200 bg-white px-4 py-4 shadow-lg">
           <nav aria-label="Mobile Navigation" className="flex flex-col gap-1">
             {NAV_LINKS.map((item) => {
               const isActive =
@@ -145,6 +145,6 @@ export default function SiteHeader() {
           </nav>
         </div>
       )}
-    </header>
+      </header>
   );
 }

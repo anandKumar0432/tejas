@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Rss } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import BlogListClient from '@/components/blog/BlogListClient';
 import { BLOG_POSTS } from '@/lib/blog-data';
 import { BRAND_NAME, SITE_URL, buildBreadcrumbJsonLd } from '@/lib/seo';
@@ -68,10 +66,7 @@ export default function BlogIndexPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-10">
             <div className="max-w-2xl">
               <p className="text-sm font-medium text-[#c6410e]">
@@ -95,10 +90,7 @@ export default function BlogIndexPage() {
           </div>
 
           <BlogListClient posts={BLOG_POSTS} />
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }

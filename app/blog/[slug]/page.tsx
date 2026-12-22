@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import { BLOG_POSTS, getBlogPostBySlug } from '@/lib/blog-data';
 import {
   BRAND_LOGO_PATH,
@@ -117,10 +115,7 @@ export default async function BlogArticlePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <main className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
           <Link
             href="/blog"
             className="inline-flex items-center gap-2 text-xs font-semibold text-neutral-600 hover:text-[#111111] transition-colors"
@@ -222,10 +217,7 @@ export default async function BlogArticlePage({
               ))}
             </div>
           </div>
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }

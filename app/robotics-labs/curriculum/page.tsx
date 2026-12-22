@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowLeft, ArrowRight, Cpu } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import GradeCurriculumExplorer from '@/components/robotics/GradeCurriculumExplorer';
 import {
   SITE_URL,
@@ -46,10 +44,7 @@ export default function RoboticsCurriculumPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-16 sm:pt-16">
+      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-16 sm:pt-16">
           <Link
             href="/robotics-labs"
             className="inline-flex items-center gap-2 text-xs font-semibold text-neutral-600 hover:text-[#111111] transition-colors"
@@ -124,10 +119,7 @@ export default function RoboticsCurriculumPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }

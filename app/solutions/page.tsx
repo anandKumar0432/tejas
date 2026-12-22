@@ -2,8 +2,6 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import SolutionsExplorer from '@/components/solutions/SolutionsExplorer';
 import AiWorkflowShowcase from '@/components/home/AiWorkflowShowcase';
 import {
@@ -46,10 +44,7 @@ export default function SolutionsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main>
+      <main>
           <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-12 sm:pt-16">
             <div className="max-w-3xl">
               <p className="text-sm font-medium text-[#c6410e]">
@@ -105,10 +100,7 @@ export default function SolutionsPage() {
               </div>
             </div>
           </section>
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }

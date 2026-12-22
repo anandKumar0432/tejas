@@ -15,8 +15,6 @@ import {
   Sparkles,
   Workflow,
 } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import IndustryShowcase from '@/components/home/IndustryShowcase';
 import AiWorkflowShowcase from '@/components/home/AiWorkflowShowcase';
 import HomeFaqAccordion from '@/components/home/HomeFaqAccordion';
@@ -118,10 +116,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main>
+      <main>
           {/* 1. Clean Editorial Hero Section (No Icons Inside Headline Text) */}
           <section className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 pt-14 pb-10 sm:pt-24 sm:pb-16 text-center">
             <p className="text-xs sm:text-sm font-medium text-[#c6410e]">
@@ -501,9 +496,6 @@ export default function HomePage() {
             </div>
           </section>
         </main>
-      </div>
-
-      <SiteFooter />
     </>
   );
 }

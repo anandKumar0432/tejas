@@ -11,8 +11,6 @@ import {
   ShieldCheck,
   Users,
 } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import { TrainerModelIllustration } from '@/components/robotics/RoboticsIllustrations';
 import {
   SITE_URL,
@@ -82,10 +80,7 @@ export default function RoboticsTrainersPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
           <Link
             href="/robotics-labs"
             className="inline-flex items-center gap-2 text-xs font-semibold text-neutral-600 hover:text-[#111111] transition-colors"
@@ -200,10 +195,7 @@ export default function RoboticsTrainersPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }

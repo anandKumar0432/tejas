@@ -12,8 +12,6 @@ import {
   Users,
   Wrench,
 } from 'lucide-react';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
 import {
   LabFloorplanIllustration,
   TrainerModelIllustration,
@@ -77,10 +75,7 @@ export default function RoboticsLabsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <div className="bg-white rounded-b-[2rem] md:rounded-b-[2.75rem] overflow-x-hidden">
-        <SiteHeader />
-
-        <main>
+      <main>
           {/* 1. Split Hero with Real Classroom Lab Illustration */}
           <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-16 sm:pt-16 sm:pb-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
@@ -431,10 +426,7 @@ export default function RoboticsLabsPage() {
               </div>
             </div>
           </section>
-        </main>
-      </div>
-
-      <SiteFooter />
+      </main>
     </>
   );
 }
