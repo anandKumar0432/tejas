@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import { Clock, Globe, Mail, Phone, ShieldCheck, Users } from 'lucide-react';
 import ContactForm from '@/components/contact/ContactForm';
+import SocialLinks from '@/components/SocialLinks';
 import {
   BRAND_COFOUNDER,
   BRAND_DOMAIN,
@@ -166,6 +167,13 @@ export default function ContactPage() {
                     <p className="font-semibold text-[#111111]">Official Website</p>
                     <p className="text-neutral-600">{BRAND_DOMAIN}</p>
                   </div>
+                </div>
+
+                <div className="pt-2">
+                  <p className="font-semibold text-[#111111] mb-3">
+                    Connect on Social Media
+                  </p>
+                  <SocialLinks variant="light" showLabels />
                 </div>
               </div>
             </div>

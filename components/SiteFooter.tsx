@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Globe, Mail, Phone, ShieldCheck } from 'lucide-react';
+import SocialLinks from '@/components/SocialLinks';
 import {
   BRAND_COFOUNDER,
   BRAND_DOMAIN,
@@ -89,6 +90,10 @@ export default function SiteFooter() {
                   Founder: {BRAND_FOUNDER} &amp; Co-Founder: {BRAND_COFOUNDER}
                 </span>
               </div>
+
+              <div className="pt-3">
+                <SocialLinks variant="dark" />
+              </div>
             </div>
           </div>
 
@@ -139,7 +144,7 @@ export default function SiteFooter() {
                 </li>
                 <li>
                   <Link href="/robotics-labs/curriculum" className="hover:text-white transition-colors">
-                    Grades 3–12 Curriculum
+                    Grades 3 to 12 Curriculum
                   </Link>
                 </li>
                 <li>

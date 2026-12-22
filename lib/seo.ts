@@ -13,6 +13,40 @@ export const BRAND_COFOUNDER = 'Raushan Raj';
 export const BRAND_LOGO_PATH = '/assets/tejas-emblem.png';
 export const BRAND_EMBLEM_PATH = '/assets/tejas-emblem.png';
 
+export interface SocialLinkItem {
+  id: 'instagram' | 'facebook' | 'x' | 'linkedin' | 'youtube';
+  name: string;
+  href: string;
+}
+
+export const SOCIAL_LINKS: SocialLinkItem[] = [
+  {
+    id: 'instagram',
+    name: 'Instagram',
+    href: 'https://www.instagram.com/tejasforttech/',
+  },
+  {
+    id: 'facebook',
+    name: 'Facebook',
+    href: 'https://www.facebook.com/tejasforttech/',
+  },
+  {
+    id: 'x',
+    name: 'X',
+    href: 'https://x.com/tejasforttech',
+  },
+  {
+    id: 'linkedin',
+    name: 'LinkedIn',
+    href: 'https://www.linkedin.com/company/tejas-fort-tech/',
+  },
+  {
+    id: 'youtube',
+    name: 'YouTube',
+    href: 'https://www.youtube.com/@tejasforttech',
+  },
+];
+
 export function buildOrganizationJsonLd() {
   return {
     '@context': 'https://schema.org',
@@ -23,6 +57,7 @@ export function buildOrganizationJsonLd() {
     logo: `${SITE_URL}${BRAND_LOGO_PATH}`,
     email: BRAND_INFO_EMAIL,
     telephone: BRAND_PHONE_PRIMARY,
+    sameAs: SOCIAL_LINKS.map((item) => item.href),
     identifier: {
       '@type': 'PropertyValue',
       name: 'MSME Udyam Registration Number',
