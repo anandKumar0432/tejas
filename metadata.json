@@ -1,0 +1,6 @@
+{
+  "name": "Tejas Fort Tech",
+  "description": "Business software, AI automation, custom website engineering, and turnkey school AI and robotics labs by Tejas Fort Tech (tejasforttech.in).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
