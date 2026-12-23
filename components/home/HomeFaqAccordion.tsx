@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import { cn } from '@/lib/utils';
 
 export interface FaqItem {
@@ -22,7 +23,7 @@ export default function HomeFaqAccordion({ items }: { items: FaqItem[] }) {
               type="button"
               onClick={() => setOpenIndex(isOpen ? null : idx)}
               aria-expanded={isOpen}
-              className="flex w-full items-center justify-between gap-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c6410e] rounded-lg py-1"
+              className="flex w-full cursor-pointer items-center justify-between gap-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c6410e] rounded-lg py-1 transition-colors duration-200 hover:text-[#c6410e]"
             >
               <span className="font-display text-base sm:text-lg font-semibold text-[#111111]">
                 {item.question}
@@ -30,16 +31,26 @@ export default function HomeFaqAccordion({ items }: { items: FaqItem[] }) {
               <ChevronDown
                 aria-hidden="true"
                 className={cn(
-                  'h-5 w-5 text-neutral-500 transition-transform duration-200 shrink-0',
+                  'h-5 w-5 text-neutral-500 transition-transform duration-200 ease-out shrink-0',
                   isOpen && 'rotate-180 text-[#c6410e]'
                 )}
               />
             </button>
-            {isOpen && (
-              <p className="mt-3 max-w-3xl text-sm sm:text-base leading-relaxed text-neutral-600">
-                {item.answer}
-              </p>
-            )}
+            <AnimatePresence initial={false}>
+              {isOpen && (
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: 'auto', opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                  className="overflow-hidden"
+                >
+                  <p className="mt-3 max-w-3xl text-sm sm:text-base leading-relaxed text-neutral-600">
+                    {item.answer}
+                  </p>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
         );
       })}

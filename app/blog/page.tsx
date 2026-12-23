@@ -1,6 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
-import { Rss } from 'lucide-react';
 import BlogListClient from '@/components/blog/BlogListClient';
 import { BLOG_POSTS } from '@/lib/blog-data';
 import { BRAND_NAME, SITE_URL, buildBreadcrumbJsonLd } from '@/lib/seo';
@@ -67,7 +65,7 @@ export default function BlogIndexPage() {
       />
 
       <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-10">
+          <div className="pb-10">
             <div className="max-w-2xl">
               <p className="text-sm font-medium text-[#c6410e]">
                 Insights &amp; Guides
@@ -79,14 +77,6 @@ export default function BlogIndexPage() {
                 Practical playbooks written by our founders and engineers to help local businesses automate smarter and schools build lasting STEM labs.
               </p>
             </div>
-
-            <Link
-              href="/blog/rss.xml"
-              className="inline-flex items-center gap-2 self-start sm:self-end rounded-full bg-[#f5f5f6] border border-neutral-200 px-4 py-2.5 text-xs font-medium text-[#111111] hover:border-[#c6410e] hover:text-[#c6410e] transition-colors whitespace-nowrap shrink-0"
-            >
-              <Rss className="h-3.5 w-3.5" />
-              <span>RSS Feed</span>
-            </Link>
           </div>
 
           <BlogListClient posts={BLOG_POSTS} />

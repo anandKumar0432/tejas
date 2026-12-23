@@ -192,14 +192,6 @@ export default function SiteFooter() {
           </p>
           <div className="flex flex-wrap items-center gap-6">
             <a
-              href="/blog/rss.xml"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
-            >
-              RSS Feed
-            </a>
-            <a
               href="/sitemap.xml"
               target="_blank"
               rel="noopener noreferrer"
