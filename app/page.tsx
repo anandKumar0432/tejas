@@ -21,6 +21,7 @@ import HomeFaqAccordion from '@/components/home/HomeFaqAccordion';
 import { HOME_FAQS } from '@/lib/software-data';
 import {
   BRAND_COFOUNDER,
+  BRAND_COFOUNDER_ROLE,
   BRAND_FOUNDER,
   BRAND_LOGO_PATH,
   BRAND_UDYAM_NO,
@@ -426,7 +427,7 @@ export default function HomePage() {
                     <span>Government of India MSME Registered ({BRAND_UDYAM_NO})</span>
                   </div>
                   <p className="text-neutral-500 pl-6">
-                    Founder: {BRAND_FOUNDER} · Co-Founder: {BRAND_COFOUNDER}
+                    Founder: {BRAND_FOUNDER} · {BRAND_COFOUNDER_ROLE}: {BRAND_COFOUNDER}
                   </p>
                 </div>
               </div>

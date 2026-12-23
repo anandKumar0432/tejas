@@ -4,6 +4,7 @@ import { Globe, Mail, Phone, ShieldCheck } from 'lucide-react';
 import SocialLinks from '@/components/SocialLinks';
 import {
   BRAND_COFOUNDER,
+  BRAND_COFOUNDER_ROLE,
   BRAND_DOMAIN,
   BRAND_FOUNDER,
   BRAND_INFO_EMAIL,
@@ -87,7 +88,7 @@ export default function SiteFooter() {
                 </span>
                 <span aria-hidden="true">·</span>
                 <span>
-                  Founder: {BRAND_FOUNDER} &amp; Co-Founder: {BRAND_COFOUNDER}
+                  Founder: {BRAND_FOUNDER} &amp; {BRAND_COFOUNDER_ROLE}: {BRAND_COFOUNDER}
                 </span>
               </div>
 

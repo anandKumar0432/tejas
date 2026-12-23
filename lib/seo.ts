@@ -10,6 +10,7 @@ export const BRAND_PHONE_SECONDARY = '+91 7563007519';
 export const BRAND_UDYAM_NO = 'UDYAM-BR-24-0062376';
 export const BRAND_FOUNDER = 'Anand Kumar';
 export const BRAND_COFOUNDER = 'Raushan Raj';
+export const BRAND_COFOUNDER_ROLE = 'Co-Founder & CEO';
 export const BRAND_LOGO_PATH = '/assets/tejas-emblem.png';
 export const BRAND_EMBLEM_PATH = '/assets/tejas-emblem.png';
 
@@ -72,7 +73,7 @@ export function buildOrganizationJsonLd() {
       {
         '@type': 'Person',
         name: BRAND_COFOUNDER,
-        jobTitle: 'Co-Founder',
+        jobTitle: BRAND_COFOUNDER_ROLE,
       },
     ],
     contactPoint: [

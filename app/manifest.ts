@@ -12,13 +12,18 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: '#c6410e',
     icons: [
       {
-        src: '/icon',
-        sizes: '32x32',
+        src: '/icon.png',
+        sizes: '192x192',
         type: 'image/png',
       },
       {
-        src: '/apple-icon',
+        src: '/apple-icon.png',
         sizes: '180x180',
+        type: 'image/png',
+      },
+      {
+        src: '/assets/tejas-emblem.png',
+        sizes: '512x512',
         type: 'image/png',
       },
     ],

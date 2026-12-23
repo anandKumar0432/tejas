@@ -77,7 +77,7 @@ export const BLOG_POSTS: BlogPost[] = [
     displayDate: 'Dec 10, 2026',
     readTime: '5 min read',
     author: 'Raushan Raj',
-    authorRole: 'Co-Founder, Tejas Fort Tech',
+    authorRole: 'Co-Founder & CEO, Tejas Fort Tech',
     keywords: [
       'hotel direct booking website',
       'hospitality software India',
@@ -144,7 +144,7 @@ export const BLOG_POSTS: BlogPost[] = [
     displayDate: 'Nov 24, 2026',
     readTime: '4 min read',
     author: 'Raushan Raj',
-    authorRole: 'Co-Founder, Tejas Fort Tech',
+    authorRole: 'Co-Founder & CEO, Tejas Fort Tech',
     keywords: [
       'reliable business software stack',
       'Next.js SEO architecture',

@@ -6,6 +6,7 @@ import ContactForm from '@/components/contact/ContactForm';
 import SocialLinks from '@/components/SocialLinks';
 import {
   BRAND_COFOUNDER,
+  BRAND_COFOUNDER_ROLE,
   BRAND_DOMAIN,
   BRAND_FOUNDER,
   BRAND_INFO_EMAIL,
@@ -145,7 +146,7 @@ export default function ContactPage() {
                   <div>
                     <p className="font-semibold text-[#111111]">Leadership</p>
                     <p className="mt-0.5 text-neutral-600">
-                      Founder: <span className="font-medium text-[#111111]">{BRAND_FOUNDER}</span> · Co-Founder:{' '}
+                      Founder: <span className="font-medium text-[#111111]">{BRAND_FOUNDER}</span> · {BRAND_COFOUNDER_ROLE}:{' '}
                       <span className="font-medium text-[#111111]">{BRAND_COFOUNDER}</span>
                     </p>
                   </div>
