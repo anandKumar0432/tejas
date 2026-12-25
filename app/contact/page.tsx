@@ -93,7 +93,7 @@ export default function ContactPage() {
                         ·
                       </span>
                       <a
-                        href="tel:+917563007519"
+                        href="tel:+918171143632"
                         className="hover:text-[#c6410e] transition-colors font-medium"
                       >
                         {BRAND_PHONE_SECONDARY}

@@ -179,7 +179,7 @@ export default function NotFound() {
                   <span>{BRAND_PHONE_PRIMARY}</span>
                 </a>
                 <a
-                  href="tel:+917563007519"
+                  href="tel:+918171143632"
                   className="inline-flex items-center gap-2 hover:text-[#c6410e] transition-colors"
                 >
                   <Phone className="h-3.5 w-3.5 text-neutral-500 shrink-0" aria-hidden="true" />
